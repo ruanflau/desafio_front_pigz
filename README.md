@@ -81,10 +81,3 @@ Usei o Claude como apoio durante o desafio, principalmente para cobrir lacunas n
 
 - O Claude me explicou o código passo a passo, como uma receita de bolo, e apontou a causa de cada erro conforme eu seguia. Ele também forneceu trechos e arquivos completos, que eu li, adaptei e apliquei no projeto.
 - As decisões de escopo, os assets, os textos finais e os commits foram meus, e todo o código foi testado localmente antes de ser enviado.
-
-## Limitações e próximos passos
-
-- O formulário ainda não envia dados: não há integração com API (fora do escopo do desafio) nem validação dos campos.
-- Os campos Estado, Cidade e Tipo de loja ainda não têm opções.
-- Os quatro slides do carrossel usam a mesma imagem, por falta dos demais assets.
-- Algumas cores foram tiradas das amostras da paleta do XD, e não dos códigos exatos, porque o código lido indicava uma cor diferente quando aplicado. Pode haver pequenas diferenças em relação ao layout.
