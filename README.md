@@ -58,8 +58,7 @@ src/
 ```
 
 ## Decisões técnicas
-
-- **Mobile-first:** os estilos base são os do celular, e a moldura 9:16 só entra a partir de 768px.
+- **Mobile-first:** o enunciado avalia o resultado em dispositivos móveis, então os estilos base são os do celular. A partir de 768px, a página aparece numa moldura 9:16, para que o layout não fique esticado em telas grandes.
 - **Tokens no `:root`:** cores, raios de borda e fonte ficam em variáveis CSS no `global.css`, então trocar o tema é mexer em um só lugar.
 - **CSS por componente:** cada seção tem o próprio `.css`, sem biblioteca de estilos, para manter o bundle pequeno.
 - **Campos reutilizáveis:** `Field`, `SelectField` e `PhoneField` usam `useId` para ligar cada `label` ao seu campo.
