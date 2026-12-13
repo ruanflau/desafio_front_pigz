@@ -76,7 +76,3 @@ Usei o Claude como apoio para cobrir lacunas nas competências exigidas e aceler
 | Erros | Caminhos de import, `vite.config.js` sem exportar a configuração, JSX com trechos soltos |
 | Layout | Hambúrguer no hero, moldura 9:16, tamanhos de texto, paleta a partir das amostras do XD |
 | Comportamentos | Autoplay de 5 s, barra de progresso e fade do carrossel |
-| Git | Commits semânticos, `commit --amend`, `pull --rebase` para resolver push recusado |
-| Documentação | Rascunho deste README |
-
-O Claude explicou o código passo a passo e forneceu trechos e arquivos completos, que eu li, adaptei e apliquei. As decisões de escopo, os assets, os textos finais e os commits foram meus, e todo o código foi testado localmente antes de ser enviado.
